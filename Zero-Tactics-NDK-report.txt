@@ -1,0 +1,32 @@
+ZERO-TACTICS NDK DIAGNOSTIC
+Mon Dec 14 16:08:24 +07 2026
+Architecture: aarch64
+HOME: /data/data/com.tom.rv2ide/files/home
+PREFIX: /data/data/com.tom.rv2ide/files/usr
+
+== SDK / NDK directories ==
+drwx------. 13 u0_a97 u0_a97 3452 Dec 14 15:25 /data/data/com.tom.rv2ide/files/home/android-sdk
+drwx------.  4 u0_a97 u0_a97 3452 Dec 14 15:34 /data/data/com.tom.rv2ide/files/home/android-sdk/ndk
+drwx------. 11 u0_a97 u0_a97 3452 Dec 14 15:34 /data/data/com.tom.rv2ide/files/home/android-sdk/ndk/27.0.12077973
+
+== LLVM prebuilt directories ==
+total 11
+drwx------.  3 u0_a97 u0_a97 3452 Dec 14 15:34 .
+drwx------.  3 u0_a97 u0_a97 3452 Dec 14 15:34 ..
+drwx------. 11 u0_a97 u0_a97 3452 Dec 14 15:34 linux-x86_64
+
+== expected compiler ==
+ls: cannot access '/data/data/com.tom.rv2ide/files/home/android-sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/bin/clang++': No such file or directory
+
+== clang++ files ==
+/data/data/com.tom.rv2ide/files/home/android-sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++
+
+== NDK host tags ==
+/data/data/com.tom.rv2ide/files/home/android-sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64
+
+== CMake / Ninja ==
+/data/data/com.tom.rv2ide/files/usr/bin/cmake
+cmake version 4.1.1
+
+/data/data/com.tom.rv2ide/files/usr/bin/ninja
+1.13.1
